@@ -18,9 +18,31 @@ body {
   width: 360px;
   padding: 30px;
   border-radius: 14px;
-  box-shadow: 0 20px 40px rgba(0, 0, 0, 0.2);
-}
+  box-shadow: 0 20px 40px rgba(0, 0, 0, 0.2);margin-right: 20px;
+  transition: 0.5s ease;
 
+}
+.sec{
+    height: 486px;
+    text-align: center;
+    overflow:auto;
+    font-size: 18px;
+
+}
+.sec ul li{
+ text-decoration:underline;
+ padding: 3px;
+ margin: 10px 0px;
+}
+.sec h2{
+     color: #1d2671;
+      margin-bottom: 8px;
+}
+.date{
+  margin-left: 5px;
+  font-weight: 700;
+  font-size: 19px;
+}
 .bmi-container h1 {
   text-align: center;
   color: #1d2671;
@@ -30,8 +52,9 @@ body {
 .subtitle {
   text-align: center;
   color: #777;
-  font-size: 14px;
+  font-size: 18px;
   margin-bottom: 25px;
+  font:500;
 }
 
 .input-group {
@@ -52,6 +75,7 @@ body {
   border: 1px solid #ccc;
   font-size: 15px;
   outline: none;
+  cursor: pointer;
 }
 
 .input-group input:focus {

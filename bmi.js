@@ -3,6 +3,8 @@ let weight = document.getElementById('weight')
 let btn = document.querySelector('.btn')
 let output = document.querySelector('h2')
 let data = document.querySelector('.data')
+let date = document.querySelector(".date")
+let bmi_container = document.querySelector(".bmi-container")
 let result =null;
 function userVal() {
     let heightVal = height.value;
@@ -33,3 +35,10 @@ btn.addEventListener('click',()=>{
    data.innerText = 'Your are Obese'  
  }
 })
+ 
+setInterval(function(){
+  let datee = new Date().toLocaleTimeString();
+  date.innerText = datee
+},1000)
+
+ 
